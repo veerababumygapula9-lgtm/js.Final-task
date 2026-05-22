@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake Store API</title>
+
+    <link rel="stylesheet" href="./second.css">
+</head>
+<body>
+
+    <h1>Shopping page</h1>
+
+    <input type="text" id="search" placeholder="Search products...">
+
+    <div class="buttons">
+
+        <button onclick="filterCategory('all')">
+            All
+        </button>
+
+        <button onclick="filterCategory('electronics')">
+            Electronics
+        </button>
+
+        <button onclick="filterCategory('jewelery')">
+            Jewelery
+        </button>
+
+        <button onclick="filterCategory('men\'s clothing')">
+            Men
+        </button>
+
+        <button onclick="filterCategory('women\'s clothing')">
+            Women
+        </button>
+
+    </div>
+
+    <h2>
+        Cart Count:
+        <span id="cart-count">0</span>
+    </h2>
+
+    <h2>
+        Total Price:
+        ₹ <span id="total">0</span>
+    </h2>
+
+    <h2 id="message"></h2>
+
+    <div id="products"></div>
+
+    <script src="./second.js"></script>
+
+</body>
+</html>
